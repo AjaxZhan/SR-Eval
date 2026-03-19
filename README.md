@@ -2,7 +2,7 @@
 
 ## About
 
-SR-Eval is a benchmark specifically designed to assess LLMs for Iterative Code gEneration under progressive requirement refinement scenarios.
+[SR-Eval](https://arxiv.org/pdf/2509.18808) is a benchmark specifically designed to assess LLMs for iterative code generation under progressive requirement refinement scenarios.
 
 ## Setup
 
